@@ -1,0 +1,1001 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+  font-family: var(--font--primary-font);
+
+  color: var(--first-color);
+}
+body {
+  background: url(./assets/back2.webp),
+    url("assets/Screenshot\ 2025-09-23\ 185554.png");
+  background-size: cover; /* Fill the screen without distortion */
+  background-repeat: no-repeat; /* Prevent tiling */
+  background-position: center; /* Center the image */
+  background-attachment: fixed;
+  background-blend-mode: screen;
+}
+
+ul {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+}
+
+.btn2 {
+  height: 3rem;
+  width: 3rem;
+  border-radius: 50%;
+  position: relative;
+  right: 0.8rem;
+  transform: rotate(-45deg);
+  border: none;
+
+  &:hover {
+    transform: rotate(45deg);
+    transform: translateX(0.8rem);
+  }
+}
+.btn2 > i {
+  color: #000000;
+    
+
+}
+.btn1 {
+  color: var(--color--second-color);
+  border-radius: 1.6rem;
+  border: none;
+    filter: url(#buttonFilter);
+          white-space: nowrap;
+}
+
+:root {
+  --second-color: #0b0516;
+  --font--primary-font: Geist, sans-serif;
+  --first-color: white;
+  --third-color: #ffffffb3;
+  --section--padding-left-right: 5%;
+  --page-container--round-corners: 0.6rem;
+  --button--button-color: white;
+  --color--second-color: #000;
+  --button--font-size: 14px;
+}
+
+span {
+  opacity: 0.7;
+}
+.navbar {
+  height: 5rem;
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 30px;
+  color: var(--third-color);
+  background-blend-mode: hue;
+
+  position: fixed;
+  top: 0%;
+  z-index: 100;
+  backdrop-filter: blur(9px);
+}
+.navbar .navSectionFirst {
+  height: 100%;
+  width: 7%;
+
+  font-size: 1.5rem;
+
+  align-items: center;
+  display: flex;
+  align-items: center;
+}
+.navbar .navSectionSecond {
+  height: 70%;
+  width: 13%;
+
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  border-radius: 0.325rem;
+  background-color: var(--second-color);
+  &:hover {
+    background-color: var(--color--second-color);
+  }
+
+  padding-left: 1rem;
+}
+
+.m1 {
+  height: 2px;
+  width: 4rem;
+
+  background-color: white;
+}
+.m2 {
+  margin-top: 1rem;
+  height: 2px;
+  width: 4rem;
+
+  background-color: white;
+}
+.mNav {
+  overflow: hidden;
+}
+.mNav:hover {
+  .m1 {
+    transform: rotate(45deg);
+  }
+  .m2 {
+    transform: rotate(-45deg);
+  }
+}
+
+#mainContainer {
+  height: 100%;
+  width: 100%;
+}
+
+.firstMainContainer {
+  height: 140vh;
+  width: 90%;
+  margin: auto;
+
+  display: flex;
+}
+.firstMainContainerSecOne {
+  padding-top: 9rem;
+  height: 100%;
+  width: 40%;
+  animation: bounce ease-out 2s;
+}
+.firstMainContainerSecOne > h1 {
+  margin-top: 2rem;
+
+  font-size: 4rem;
+  padding-right: 30px;
+  font-weight: 200;
+  padding-top: 0.8rem;
+}
+
+.firstMainContainerSecOne > button {
+  margin-top: 2rem;
+
+  color: var(--color--second-color);
+  border-radius: 0.8rem;
+  border: none;
+}
+.btn1 {
+  padding: 15px;
+  font-weight: 700;
+}
+.firstMainContainerSecOne > .btn2 > i {
+  color: #000000;
+}
+.firstMainContainerSecOne > .btn2 {
+  height: 3rem;
+  width: 3rem;
+  border-radius: 50%;
+  position: relative;
+  right: 0.8rem;
+  transform: rotate(-45deg);
+
+  &:hover {
+    transform: rotate(45deg);
+    transform: translateX(0.8rem);
+  }
+}
+
+.btn1:hover ~ .btn2 {
+  transform: rotate(45deg);
+  transform: translateX(1rem);
+}
+
+.SectionPara {
+  font-size: 1.2rem;
+  padding-top: 2rem;
+  text-indent: 3rem;
+}
+.SectionPara2 {
+  line-height: 4rem;
+  padding-top: 2rem;
+  font-size: 1.5rem;
+}
+.firstMainContainerSecTwo {
+  padding: 0px 5rem 0px 10rem;
+  height: 100%;
+  width: 60%;
+  display: flex;
+  justify-content: space-around;
+  animation: bounce ease-out 2s;
+}
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(100px);
+  }
+  70% {
+    transform: translateY(50px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.firstMainContainerSecTwo ul:first-child {
+  padding-top: 8rem;
+  display: grid;
+  gap: 20px;
+}
+.firstMainContainerSecTwo ul:last-child {
+  padding-top: 2rem;
+  display: grid;
+  gap: 0px;
+}
+.firstMainContainerSecTwo > ul > li > img {
+  height: 12rem;
+  width: 12rem;
+  transform: scale(1.1);
+  transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+  -o-transition-duration: 10s;
+  background: none;
+}
+
+.iconSection {
+  height: 12rem;
+  width: 100%;
+
+  display: flex;
+  padding: 2rem;
+  justify-content: space-between;
+}
+.iconSection > .icon {
+  background-color: rgba(59, 54, 54, 0.9);
+  height: 7rem;
+  width: 9rem;
+  display: grid;
+  place-content: center;
+  border-radius: 1rem;
+}
+.iconSection > .icon > a > img {
+  height: 5rem;
+  width: 5rem;
+}
+.iconSection > .icon2 > a > img {
+  height: 2rem;
+  width: 2rem;
+}
+.iconSection > .icon3 > a > img {
+  height: 2rem;
+  width: 2rem;
+}
+.iconSection > .icon4 > a > img {
+  height: 2rem;
+  width: 2rem;
+}
+.iconSection > .icon6 > a > img {
+  height: 2rem;
+  width: 2rem;
+}
+.iconSection > .icon7 > a > img {
+  height: 2rem;
+  width: 2rem;
+}
+
+.teamInfo {
+  margin: 100px auto;
+  height: 12rem;
+  width: 90%;
+  display: flex;
+
+  justify-content: space-around;
+  /* border: 2px solid yellow; */
+}
+.teamInfo ul:first-child {
+  width: 22%;
+}
+.teamInfo ul:last-child {
+  width: 28%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.teamInfo ul:nth-child(2) {
+  width: 50%;
+}
+.teamInfo ul > li > img {
+  height: 3rem;
+  width: 3rem;
+  border-radius: 50%;
+}
+.teamInfo ul > li > h2 {
+  opacity: 100;
+  font-size: 48px;
+  font-weight: 400;
+}
+
+.founderInfo {
+  height: 85vh;
+  width: 90%;
+
+  display: flex;
+  margin: auto;
+}
+
+.founderInfo1 {
+  height: 100%;
+  width: 30%;
+  border-radius: 1rem;
+  object-fit: cover;
+  overflow: hidden;
+}
+.founderInfo1 > img {
+  height: 90%;
+  width: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+  border-radius: 1rem;
+}
+.founderInfo1 > button {
+  position: absolute;
+  z-index: 5;
+}
+.founderInfo1 > .btn1 {
+  margin-top: 25rem;
+  left: 5rem;
+}
+.founderInfo1 > .btn2 {
+  margin-top: 25rem;
+  left: 13.2rem;
+}
+
+.founderInfo2 {
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+  width: 70%;
+  padding: 2rem 2rem 0px 0px;
+  font-size: 1.2rem;
+}
+.founderInfo2 ul:first-child {
+  height: 100%;
+  width: 40%;
+}
+.founderInfo2 ul:last-child {
+  height: 100%;
+  width: 60%;
+}
+.founderInfo2 ul li:first-child {
+  text-indent: 5rem;
+}
+.founderInfo2 ul li > a {
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.7);
+  &:hover {
+    text-decoration-color: rgba(255, 255, 255, 1);
+  }
+}
+
+.teamWorkInfo {
+  padding: 0px 15rem;
+  margin: 100px auto;
+  height: 40vh;
+  width: 90%;
+  /* border: 2px solid red; */
+  text-align: center;
+  line-height: 3.5rem;
+}
+.teamWorkInfo > .btn1 {
+  width: 8rem;
+}
+.teamWorkInfo > h1 {
+}
+.servicesOfCompany {
+  margin: auto;
+  height: 125vh;
+  width: 90%;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 1rem;
+}
+.servicesOfCompany > .serv {
+  background-color: rgb(36, 28, 28);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.serv > img:first-child {
+  padding: 1rem;
+  height: 6rem;
+  width: 6rem;
+  position: absolute;
+}
+.serv1 > img:nth-child(2) {
+  opacity: 0.1;
+  height: 12rem;
+  position: relative;
+  left: -2rem;
+}
+.serv2 > img:nth-child(2) {
+  opacity: 0.1;
+  height: 13rem;
+  position: relative;
+  left: -2rem;
+}
+.serv3 > img:nth-child(2) {
+  opacity: 0.1;
+  height: 13rem;
+  left: -2rem;
+
+  position: relative;
+}
+.serv4 > img:nth-child(2) {
+  opacity: 0.1;
+  height: 13rem;
+  position: relative;
+  left: -2rem;
+}
+.serv5 > img:nth-child(2) {
+  opacity: 0.1;
+  height: 12rem;
+  position: relative;
+  left: -2rem;
+}
+.serv6 > img:nth-child(2) {
+  opacity: 0.1;
+  height: 13rem;
+  position: relative;
+  left: -2rem;
+}
+.serv > p {
+  padding: 1rem;
+}
+.serv > a {
+  padding: 1rem;
+}
+.serv p:first-of-type {
+  padding-top: 3rem;
+}
+.diliveryInfo {
+  height: 70vh;
+  width: 90%;
+
+  margin: 200px auto;
+  display: flex;
+  padding: 1rem;
+  background-color: rgba(17, 11, 11, 0.6);
+}
+.serv > a {
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.7);
+  &:hover {
+    text-decoration-color: rgba(255, 255, 255, 1);
+  }
+}
+
+.diliverySec1 {
+  height: 100%;
+  width: 25%;
+
+  border-radius: 1rem;
+}
+.diliverySec1 > img {
+  height: 100%;
+  width: 100%;
+  border-radius: 1rem;
+}
+.diliverySec2 {
+  height: 100%;
+  width: 45%;
+
+  font-size: 1.5rem;
+  padding: 8rem 3rem 0rem 1rem;
+  text-indent: 3rem;
+}
+.diliverySec2 > img {
+  margin-top: 4rem;
+  height: 4.25rem;
+  width: 4.25rem;
+  float: left;
+}
+.diliverySec2 > h4 {
+  margin-top: 4rem;
+  font-weight: 500;
+}
+.diliverySec2 > p {
+  font-weight: 300;
+}
+.diliverySec3 {
+  height: 100%;
+  width: 30%;
+  /* border: 2px solid yellow; */
+  border-left: 1px solid grey;
+  padding: 4rem 1rem 1rem 3rem;
+}
+.diliverySec3 > h1 {
+  font-weight: 500;
+  font-size: 4rem;
+  padding-top: 2rem;
+}
+
+.goalSection {
+  height: 30vh;
+  width: 90%;
+  /* border: 2px solid red; */
+  text-align: center;
+  margin: auto;
+  line-height: 3rem;
+}
+
+.goalSectionImages {
+  margin: auto;
+  height: 290vh;
+  width: 90%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.imageSection {
+  height: 90%;
+  width: 100%;
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+.goalsectionImagesInfo > .imageFootSection {
+  height: 10%;
+  width: 100%;
+  padding-top: 0.5rem;
+}
+.imageFootSection {
+  font-size: x-large;
+}
+.imageFootSection > span {
+  padding-left: 12rem;
+  font-size: 1rem;
+}
+
+.imageSection > img {
+  height: 100%;
+  width: 100%;
+  border-radius: 1.5rem;
+  &:hover {
+    filter: blur(1rem);
+    transform: scale(1.3);
+    transition: all;
+    transition-duration: 500ms;
+  }
+}
+.buttonSection {
+  height: 10vh;
+  width: 90%;
+  margin: 3rem auto;
+
+  display: flex;
+  justify-content: center;
+  grid-template-rows: 1;
+
+  font-weight: 700;
+}
+.buttonSection button:first-child {
+  height: 3rem;
+  width: 10rem;
+}
+.teamInfo2 > ul > li > h2 {
+  font-size: 2.8rem;
+}
+.teamInfo2 > ul > li > img {
+  height: 2rem;
+  display: grid;
+  gap: 1rem;
+  border-radius: 1px;
+}
+.ExpertiesSection {
+  height: 100vh;
+  width: 90%;
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+
+  margin: auto;
+  border-radius: 1.5rem;
+
+  gap: 1.5rem;
+}
+.ExpertiesInfoSection {
+  background-color: rgba(7, 7, 7, 0.7);
+
+  border-radius: 1.5rem;
+}
+.ExpertiesSection .info1 {
+  grid-area: 1/ 1/ 3/ 1;
+}
+.ExpertiesSection .info1 img {
+  height: 100%;
+  width: 100%;
+  border-radius: 1.5rem;
+}
+.ExpertiesInfoSection > h1 {
+  font-size: 5rem;
+  padding: 3rem;
+  font-weight: 500;
+}
+.ExpertiesInfoSection > span {
+  padding: 0rem 3rem;
+}
+
+.scopeSection {
+  height: 80vh;
+  width: 90%;
+  margin: auto;
+
+  background-color: rgba(90, 9, 90, 0.6);
+  background-blend-mode: lighten;
+  padding: 1rem;
+  border-radius: 1.5rem;
+}
+.mainScope {
+  height: 80%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.mainScope > h2 {
+  width: 49rem;
+  text-indent: 3rem;
+}
+.mainScope > div {
+  display: flex;
+  gap: 1rem;
+}
+.mainScope > div > a {
+  height: 3rem;
+  width: 3rem;
+  background-color: purple;
+  display: grid;
+  place-content: center;
+  border-radius: 1rem;
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+
+.footScope {
+  height: 20%;
+  width: 100%;
+  display: flex;
+}
+.footScope > img {
+  margin-top: 2rem;
+  height: 70%;
+  width: 5rem;
+  border-radius: 1rem;
+}
+.footScope > p,
+span {
+  margin-top: 3rem;
+  flex-direction: row;
+}
+.footScope > div {
+  padding-top: 3rem;
+}
+
+.leadInfoSection {
+  height: 100vh;
+  width: 90%;
+
+  margin: 12rem auto;
+  border-radius: 1.5rem;
+}
+
+.leadInfoSection > img {
+  height: 100%;
+  width: 100%;
+  z-index: 6;
+  object-fit: cover;
+  border-radius: 1.5rem;
+  position: relative;
+  filter: sepia(3);
+  filter: saturate(80%);
+}
+.leadInfoSection > div,
+p,
+h1 {
+  position: relative;
+  z-index: 8;
+}
+.leadInfoSection > h1 {
+  margin-top: -9rem;
+  font-size: 4rem;
+  padding-left: 5rem;
+  font-weight: 500;
+}
+.leadInfoSection > p {
+  font-size: 1.5rem;
+  padding-left: 5rem;
+  font-weight: 500;
+}
+.leadInfoSection > div > .btn1 {
+  width: 10rem;
+}
+.leadInfoSection > div {
+  margin-left: 62rem;
+  margin-top: -3rem;
+}
+
+.trendSection {
+  height: 90vh;
+  width: 90%;
+
+  display: flex;
+  margin: auto;
+}
+.trendSection > .trendSection1 {
+  height: 100%;
+  width: 50%;
+}
+.trendSection > .trendSection2 {
+  height: 100%;
+  width: 50%;
+  border-radius: 1rem;
+  background-image: url(./assets/trendImage.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 1rem;
+}
+
+.trendSection2 > a > p {
+  padding-top: 25rem;
+  padding-bottom: 2rem;
+}
+.trendSection2 > a:first-child,
+a:nth-child(2) {
+  padding: 0.5rem;
+  background-color: rgba(15, 12, 12, 0.7);
+  border-radius: 1rem;
+}
+.trendSection2 > a:last-child {
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.7);
+  &:hover {
+    text-decoration-color: rgba(255, 255, 255, 1);
+  }
+}
+.trendSection1 > h1 {
+  font-size: 4rem;
+  font-weight: 300;
+  padding-top: 2rem;
+}
+.trendSection1 > button {
+  margin-top: 17rem;
+}
+
+.BrandSection {
+  margin: 2rem auto;
+  height: 70vh;
+  width: 90%;
+  border-radius: 1rem;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.brandSection {
+  border-radius: 1rem;
+  padding: 1rem;
+}
+.brandSection1 {
+  background-image: url(./assets/brand1.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.brandSection2 {
+  background-image: url(./assets/brand2.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.brandSection3 {
+  background-image: url(./assets/brand3.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.BrandSection > div > a:first-child,
+a:nth-child(2) {
+  padding: 0.5rem;
+  background-color: rgba(15, 12, 12, 0.7);
+  border-radius: 1rem;
+}
+.BrandSection > div > a > p {
+  padding-top: 20rem;
+
+  padding-bottom: 2rem;
+}
+.BrandSection > div > a:last-child {
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.7);
+  &:hover {
+    text-decoration-color: rgba(255, 255, 255, 1);
+  }
+}
+
+.leaderShipSection {
+  height: 100vh;
+  width: 90%;
+  margin: 10rem auto;
+
+  display: flex;
+  text-align: center;
+}
+.leaderShipSection > .leader1,
+.leader3 {
+  height: 100%;
+  width: 25%;
+  position: relative;
+  overflow: hidden;
+}
+.leaderShipSection > .leader2 {
+  height: 100%;
+  width: 50%;
+
+  padding: 7rem;
+}
+
+.leader2 > h1 {
+  padding-top: 2rem;
+  font-size: 3rem;
+}
+
+.leader2 > p {
+  padding: 2rem 0rem;
+}
+
+.leader3 > img {
+  height: 100%;
+  animation: rotate360 10s linear infinite;
+}
+
+.leader1 > img {
+  height: 100%;
+  position: relative;
+  right: 21.7rem;
+  animation: rotate360 10s linear infinite;
+}
+@keyframes rotate360 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+#mainContainer #blure {
+  height: 15vh;
+  width: 100%;
+
+  position: relative;
+  position: fixed;
+  top: 32rem;
+  z-index: 100;
+  backdrop-filter: blur(9px);
+}
+
+footer {
+  height: 130vh;
+  width: 100%;
+  position: relative;
+  z-index: 100;
+  /* background-color: black; */
+}
+.footerSectionFirst {
+  height: 50%;
+  width: 90%;
+  margin: auto;
+  display: flex;
+}
+.footerSectionFirst > .Firstfoot1 {
+  height: 100%;
+  width: 40%;
+  display: flex;
+  justify-content: space-around;
+}
+.Firstfoot1 > ul {
+  padding-top: 60px;
+  line-height: 30px;
+  gap: 20px;
+}
+/* .Firstfoot1 > ul > li:hover a {
+  text-decoration: underline;
+} */
+.footerSectionFirst > .Firstfoot2 {
+  height: 100%;
+  width: 60%;
+  padding-left: 22rem;
+}
+
+.Firstfoot1 > ul > li > a {
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.5);
+  &:hover {
+    text-decoration-color: rgba(255, 255, 255, 1);
+  }
+}
+.Firstfoot2 {
+  padding-top: 5rem;
+}
+
+.Firstfoot2 > input {
+  margin-top: 1rem;
+  outline: none;
+  padding: 1rem 0.3rem;
+  border-radius: 0.5rem;
+  border: none;
+  background-color: rgba(59, 4, 4, 0.7);
+  &::placeholder {
+    text-align: center;
+  }
+  &:hover {
+    background-color: #2e003e;
+  }
+}
+.Firstfoot2 > button {
+  margin-top: 1rem;
+  padding: 15px;
+  width: 22.5rem;
+  color: var(--color--second-color);
+  font-weight: 800;
+  border-radius: 0.5rem;
+  border: none;
+}
+.footerSectionSecond {
+  height: 35%;
+  width: 90%;
+  margin: auto;
+  background-color: rgba(7, 6, 6, 0.6);
+}
+.footerSectionSecond > img {
+  height: 100%;
+  width: 100%;
+}
+.footerSectionThree {
+  height: 15%;
+  width: 90%;
+  padding-top: 30px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+aside {
+  height: 4rem;
+  width: 25%;
+  background-color: var(--first-color);
+  display: flex;
+  align-items: center;
+  z-index: 5;
+  position: relative;
+  position: fixed;
+  top: 33rem;
+  left: 62rem;
+  z-index: 100;
+}
+aside > a > p {
+  color: var(--color--second-color);
+  display: inline;
+}
+aside > a > p > strong {
+  color: rgb(119, 119, 177);
+}
+aside > a > img {
+  height: 20px;
+  width: 30px;
+ 
+}
+
+
